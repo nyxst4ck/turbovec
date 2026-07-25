@@ -5,7 +5,7 @@
 ## Install
 
 ```bash
-pip install turbovec[langchain]
+pip install 'turbovec[langchain]'
 ```
 
 ## Basic usage

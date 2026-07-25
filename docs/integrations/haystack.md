@@ -5,7 +5,7 @@
 ## Install
 
 ```bash
-pip install turbovec[haystack]
+pip install 'turbovec[haystack]'
 ```
 
 ## Basic usage

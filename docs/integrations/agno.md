@@ -5,7 +5,7 @@
 ## Install
 
 ```bash
-pip install turbovec[agno]
+pip install 'turbovec[agno]'
 ```
 
 ## Basic usage
