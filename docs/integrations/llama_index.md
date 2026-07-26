@@ -5,7 +5,7 @@
 ## Install
 
 ```bash
-pip install turbovec[llama-index]
+pip install 'turbovec[llama-index]'
 ```
 
 ## Basic usage
